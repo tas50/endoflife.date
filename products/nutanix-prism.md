@@ -39,7 +39,6 @@ releases:
     latest: "pc.7.5.2.6"
     latestReleaseDate: 2026-12-08
 
-
   - releaseCycle: "pc.7.3"
     releaseDate: 2025-06-24
     eoas: 2026-09-30
